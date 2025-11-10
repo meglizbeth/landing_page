@@ -10,6 +10,30 @@ body {
     background: #1F2937;
 }
 
+.topmenu {
+    padding: 10px 60px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu_links {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+    gap: 20px;
+}
+
+img {
+    height: auto;
+    width: 350px;
+}
+
 .hero_logo, .ctaheader {
     font-size: 24px;
     font-weight: 900;
@@ -27,6 +51,9 @@ body {
     color: #E5E7EB;
 }
 
+.hero_secondary_text {
+    margin-bottom: 10px;
+}
 ul {
     list-style-type: none;
     margin: 0;
@@ -41,8 +68,19 @@ a {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
 }
 
+.card_img {
+    max-width: 75px;
+    max-height: 75px;
+}
+
+.card {
+    max-width: 200px;
+}
 .quotesection {
     background-color: #E5E7EB;
 }
@@ -67,4 +105,14 @@ a {
 button {
     font-size: 14px;
     font-weight: 900;
+    border-radius: 4px;
+    padding: 6px 18px;
+    }
+
+.herobutton {
+    border: none;
+}
+
+.ctabutton {
+    border: 1px solid #E5E7EB;
 }
