@@ -34,11 +34,11 @@ img {
     width: 350px;
 }
 
-.hero_logo, .ctaheader {
+.ctaheader, .hero_logo {
     font-size: 24px;
     font-weight: 900;
     color: #F9FAF8;
-}
+ }
 
 .hero_main_text {
     font-size: 48px;
@@ -64,25 +64,46 @@ a {
     text-decoration: none;
 }
 
-.info {
+.info_main_text {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
     display: flex;
     justify-content: center;
-    gap: 50px;
+    padding: 30px;
 }
 
-.card_img {
-    max-width: 75px;
-    max-height: 75px;
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
 }
 
 .card {
-    max-width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 150px;
+    flex-wrap: wrap;
 }
+
+.card_img {
+    max-width: 100px;
+    max-height: 100px;
+}
+
+.text {
+    font-size: 10px;
+    text-align: center;
+    font-style: italic;
+    padding: 10px;
+}
+
 .quotesection {
     background-color: #E5E7EB;
+    padding: 60px;
 }
 
 .quote {
@@ -95,11 +116,21 @@ a {
 .signature {
     font-size: 18px;
     font-weight: 900;
+    text-align: right;
 }
 
 .calltoaction, button {
     background-color: #3882F6;
     color: #E5E7EB;
+}
+
+.calltoaction {
+    margin: 60px;
+    border-radius: 4px;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 button {
@@ -115,4 +146,14 @@ button {
 
 .ctabutton {
     border: 1px solid #E5E7EB;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
